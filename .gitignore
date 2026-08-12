@@ -1,0 +1,14 @@
+# Database / secrets
+.env
+config.local.php
+
+# Uploaded files
+uploads/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
